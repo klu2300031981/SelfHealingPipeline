@@ -1,0 +1,4 @@
+outs:
+- md5: 8e27f21dc8c31eb54e3dc95f3ef6d517
+  size: 72512
+  path: cleaned_titanic.csv
